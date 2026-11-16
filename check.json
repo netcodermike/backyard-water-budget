@@ -1,0 +1,11 @@
+{
+  "command": [
+    "node",
+    "app.mjs"
+  ],
+  "expected": {
+    "finalLiters": 0,
+    "overflowLiters": 10,
+    "unmetLiters": 17
+  }
+}
